@@ -1,0 +1,12 @@
+/* Pequeños ajustes propios; el diseño principal usa utilidades de Tailwind CSS. */
+html { scroll-behavior: smooth; }
+body { font-family: Arial, Helvetica, sans-serif; }
+::selection { background: #d8b4a0; color: #20201e; }
+
+/* Mantiene legibles las imágenes si el proveedor externo no responde. */
+img { background-color: #f1efec; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}
